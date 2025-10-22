@@ -1,0 +1,76 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    position: relative;
+}
+.menu{
+    width: 100%;
+    height: 109px;
+    background-color: #F5F5F5CC;
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    bottom: 0px;
+    z-index: 99;
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    position: fixed;
+    left: 222px;
+    top: -189px;
+}
+.menu>ul>li>a{
+    color: black;
+}
+.lol{
+    width: 100%;
+    height: 553px;
+    background-color: #F4F4F4;
+    top: -65px;
+    text-align: center;
+    margin: auto;
+}
+.ok{
+    top: 111px;
+}
+.div{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+}
+.io1{
+    top: -67px;
+    width: 50%;
+}
+.io1>img{
+    width: 713px;
+    height: 596px;
+    top: 2px;
+}
+.io2{
+    width: 50%;
+    left: 264px;
+}
+.klo{
+    width: 100%;
+    height: 500px;
+    background-color: #F8F8F8;
+}
+.lpl1{
+    width: 414px;height: 414px;background-color: #FFFFFFE5;border: 1px solid #B58B61;
+}
+.google>h3+h1+p+input+button{
+    top: 35px;
+    left: 35px;
+}
